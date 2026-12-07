@@ -10,9 +10,8 @@ and attempting to reach the other side safely.
 ---
 
 ## Videos
-- [Code Demo](INSERT_VIDEO_LINK)
-- [Code Walkthrough](INSERT_VIDEO_LINK)
-
+- [Code Demo] https://www.youtube.com/watch?v=JIsIfRtyUlA
+- [Code Walkthrough] (https://www.youtube.com/watch?v=JIsIfRtyUlA)
 ## Libraries
 - Pygame
 - Asyncio (for browser compatibility)
