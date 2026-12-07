@@ -1,4 +1,3 @@
-
 """
 William Rockwell
 Frogger Game
@@ -6,10 +5,11 @@ Frogger Game
 """
 
 import pygame
+import asyncio  
 from frogger import *
 
 
-def main():
+async def main(): 
     pygame.init()
 
     screen = pygame.display.set_mode((800, 600))
@@ -31,8 +31,8 @@ def main():
             if event.type == pygame.KEYDOWN:
                 move_frog(frog, event.key)
 
-        move_cars(cars)   
-        
+        move_cars(cars)
+
         if check_collision(frog, cars):
             reset_frog(frog)
 
@@ -47,8 +47,10 @@ def main():
         pygame.display.flip()
         clock.tick(60)
 
+        await asyncio.sleep(0)  
+
     pygame.quit()
 
 
 if __name__ == "__main__":
-    main()
+    asyncio.run(main())  
